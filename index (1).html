@@ -1,0 +1,555 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Muhammad Hamood Ur Rehman Khan, Pharm.D | Medical Scribe</title>
+<link href="https://fonts.googleapis.com/css2?family=Atkinson+Hyperlegible:wght@400;700&family=Newsreader:opsz,wght@6..72,500&display=swap" rel="stylesheet">
+<meta name="claude:search" content="Five-page portfolio of a Pharm.D medical scribe team lead, with experience, fictional sample chart notes, education, skills and contact details.">
+<style>
+:root {
+  --bg: #eef3f4;
+  --sheet: #ffffff;
+  --ink: #14303d;
+  --mute: #4f6670;
+  --line: #c5d5d9;
+  --tab: #0d6b6e;
+  --mark: #fff0a8;
+  --grid-color: rgba(13, 107, 110, 0.045);
+  box-sizing: border-box;
+  padding-top: env(safe-area-inset-top, 0px);
+  padding-bottom: env(safe-area-inset-bottom, 0px);
+}
+
+@media (prefers-color-scheme: dark) {
+  :root:not([data-theme="light"]) {
+    --bg: #0f1c22;
+    --sheet: #172a32;
+    --ink: #e6f0f2;
+    --mute: #a3bac2;
+    --line: #31505b;
+    --tab: #6fcfc9;
+    --mark: #5c5118;
+    --grid-color: rgba(111, 207, 201, 0.035);
+    color-scheme: dark;
+  }
+}
+
+:root[data-theme="dark"] {
+  --bg: #0f1c22;
+  --sheet: #172a32;
+  --ink: #e6f0f2;
+  --mute: #a3bac2;
+  --line: #31505b;
+  --tab: #6fcfc9;
+  --mark: #5c5118;
+  --grid-color: rgba(111, 207, 201, 0.035);
+  color-scheme: dark;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  background-color: var(--bg);
+  /* Subtle medical touch: clinical graph grid + minimalist medical crosses & ECG heartbeat line */
+  background-image:
+    radial-gradient(circle at 12% 18%, rgba(13, 107, 110, 0.08) 0%, transparent 40%),
+    radial-gradient(circle at 88% 82%, rgba(13, 107, 110, 0.07) 0%, transparent 42%),
+    linear-gradient(var(--grid-color) 1px, transparent 1px),
+    linear-gradient(90deg, var(--grid-color) 1px, transparent 1px),
+    url("data:image/svg+xml,%3Csvg width='90' height='90' viewBox='0 0 90 90' xmlns='http://www.w3.org/2000/svg'%3E%3Cpath d='M42 22h6v10h10v6H48v10h-6V38H32v-6h10V22z' fill='%230d6b6e' fill-opacity='0.045'/%3E%3Cpath d='M0 72h26l5-10 6 20 5-14 4 4h44' fill='none' stroke='%230d6b6e' stroke-opacity='0.055' stroke-width='1.5' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E");
+  background-size: auto, auto, 28px 28px, 28px 28px, 90px 90px;
+  background-attachment: fixed;
+  color: var(--ink);
+  font: 17px/1.6 "Atkinson Hyperlegible", Verdana, sans-serif;
+}
+
+@media (prefers-color-scheme: dark) {
+  body {
+    background-image:
+      radial-gradient(circle at 12% 18%, rgba(111, 207, 201, 0.06) 0%, transparent 40%),
+      radial-gradient(circle at 88% 82%, rgba(111, 207, 201, 0.05) 0%, transparent 42%),
+      linear-gradient(var(--grid-color) 1px, transparent 1px),
+      linear-gradient(90deg, var(--grid-color) 1px, transparent 1px),
+      url("data:image/svg+xml,%3Csvg width='90' height='90' viewBox='0 0 90 90' xmlns='http://www.w3.org/2000/svg'%3E%3Cpath d='M42 22h6v10h10v6H48v10h-6V38H32v-6h10V22z' fill='%236fcfc9' fill-opacity='0.045'/%3E%3Cpath d='M0 72h26l5-10 6 20 5-14 4 4h44' fill='none' stroke='%236fcfc9' stroke-opacity='0.055' stroke-width='1.5' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E");
+  }
+}
+
+/* Navigation Bar */
+.site-nav {
+  background: var(--sheet);
+  border-bottom: 1px solid var(--line);
+  position: sticky;
+  top: 0;
+  z-index: 10;
+  box-shadow: 0 2px 10px rgba(20, 48, 61, 0.04);
+}
+
+.nav-inner {
+  max-width: 780px;
+  margin: auto;
+  padding: 12px 20px;
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+}
+
+.nav-brand {
+  font-family: Newsreader, Georgia, serif;
+  font-weight: 500;
+  font-size: 1.15rem;
+  color: var(--ink);
+  text-decoration: none;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.nav-brand::before {
+  content: "+";
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 22px;
+  height: 22px;
+  background: var(--tab);
+  color: #fff;
+  font-family: "Atkinson Hyperlegible", sans-serif;
+  font-weight: 700;
+  font-size: 1rem;
+  border-radius: 4px;
+}
+
+.nav-links {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 16px;
+}
+
+.nav-links a {
+  color: var(--mute);
+  text-decoration: none;
+  font-weight: 700;
+  font-size: 0.95rem;
+  padding-bottom: 2px;
+  border-bottom: 2px solid transparent;
+  transition: color 0.15s ease, border-color 0.15s ease;
+}
+
+.nav-links a:hover,
+.nav-links a.active {
+  color: var(--tab);
+  border-bottom-color: var(--tab);
+}
+
+main {
+  max-width: 780px;
+  margin: auto;
+  padding: 36px 20px 60px;
+}
+
+h1, h2 {
+  font-family: Newsreader, Georgia, serif;
+  font-weight: 500;
+  line-height: 1.15;
+}
+
+h1 {
+  font-size: clamp(2rem, 6.5vw, 3.1rem);
+  margin: 0 0 12px;
+}
+
+h2 {
+  font-size: 1.7rem;
+  margin: 40px 0 12px;
+  border-bottom: 2px solid var(--tab);
+  padding-bottom: 6px;
+}
+
+h3 {
+  margin: 22px 0 4px;
+  font-size: 1.12rem;
+}
+
+p {
+  margin: 8px 0;
+}
+
+ul {
+  padding-left: 20px;
+  margin: 8px 0;
+}
+
+li {
+  margin-bottom: 6px;
+}
+
+a {
+  color: var(--tab);
+  font-weight: 700;
+}
+
+a:focus-visible {
+  outline: 3px solid var(--tab);
+  outline-offset: 3px;
+}
+
+.role {
+  font-size: 1.15rem;
+}
+
+.mute {
+  color: var(--mute);
+  font-size: 0.95rem;
+}
+
+/* Clinical Note Cards */
+.note {
+  background: var(--sheet);
+  border: 1px solid var(--line);
+  border-top: 8px solid var(--tab);
+  padding: 8px 22px 20px;
+  margin: 18px 0 28px;
+  box-shadow: 0 4px 16px rgba(20, 48, 61, 0.05);
+}
+
+.note div {
+  display: grid;
+  grid-template-columns: 120px 1fr;
+  gap: 12px;
+  border-bottom: 1px solid var(--line);
+  padding: 10px 0;
+}
+
+.note div:last-of-type {
+  border-bottom: none;
+}
+
+.note ol {
+  margin: 0;
+  padding-left: 18px;
+}
+
+mark {
+  background: var(--mark);
+  color: inherit;
+  padding: 0 4px;
+}
+
+/* Simple Cards & Grids */
+.card {
+  background: var(--sheet);
+  border: 1px solid var(--line);
+  border-left: 5px solid var(--tab);
+  padding: 16px 20px;
+  margin: 18px 0;
+  box-shadow: 0 3px 12px rgba(20, 48, 61, 0.04);
+}
+
+.card h3:first-child {
+  margin-top: 0;
+}
+
+.grid-2 {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+  gap: 16px;
+  margin: 16px 0;
+}
+
+.pill-list {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  list-style: none;
+  padding: 0;
+  margin: 12px 0;
+}
+
+.pill-list li {
+  background: var(--sheet);
+  border: 1px solid var(--line);
+  padding: 4px 12px;
+  font-size: 0.9rem;
+  font-weight: 700;
+  margin: 0;
+}
+
+.btn {
+  display: inline-block;
+  background: var(--tab);
+  color: #fff;
+  text-decoration: none;
+  padding: 10px 18px;
+  font-weight: 700;
+  margin: 12px 8px 0 0;
+  border-radius: 3px;
+}
+
+.btn:hover {
+  opacity: 0.92;
+}
+
+.btn-outline {
+  background: var(--sheet);
+  color: var(--tab);
+  border: 2px solid var(--tab);
+}
+
+footer {
+  max-width: 780px;
+  margin: auto;
+  padding: 20px;
+  border-top: 1px solid var(--line);
+  color: var(--mute);
+  font-size: 0.9rem;
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  gap: 10px;
+}
+
+@media (max-width: 520px) {
+  .note div {
+    grid-template-columns: 1fr;
+    gap: 2px;
+  }
+}
+html{scroll-padding-top:90px}
+.btn{color:var(--bg)}.btn-outline{color:var(--tab)}
+.js .page{display:none}.js .page.show{display:block}
+@media print{.site-nav{display:none}.js .page,.page{display:block;break-after:page}.page:last-of-type{break-after:auto}body{background-image:none}}
+</style>
+</head>
+<body>
+<nav class="site-nav">
+  <div class="nav-inner">
+    <a href="#home" class="nav-brand">Hamood Khan, Pharm.D</a>
+    <div class="nav-links">
+      <a href="#home">Home</a>
+      <a href="#experience">Experience</a>
+      <a href="#samples">Chart Samples</a>
+      <a href="#education">Education &amp; Skills</a>
+      <a href="#contact">Contact</a>
+    </div>
+  </div>
+</nav>
+<section class="page" id="p-home">
+<main>
+  <header>
+    <h1>Muhammad Hamood Ur Rehman Khan</h1>
+    <p class="role">Pharm.D, medical scribe team lead. Remote clinical documentation for US healthcare providers.</p>
+    <p><a href="mailto:raja.hamood007@gmail.com">raja.hamood007@gmail.com</a></p>
+    <p>
+      <a href="#samples" class="btn">View Sample Charts</a>
+      <a href="#experience" class="btn btn-outline">Experience</a>
+    </p>
+  </header>
+
+  <h2>At a glance</h2>
+  <div class="grid-2">
+    <div class="card">
+      <strong>20–24+ Encounters / Shift</strong>
+      <p class="mute">Real-time charting in fast-paced U.S. clinical workflows without sacrificing accuracy.</p>
+    </div>
+    <div class="card">
+      <strong>Pharm.D &amp; M.Phil. Scholar</strong>
+      <p class="mute">Pharmacist-trained precision for medication reconciliation, dosing, and clinical terms.</p>
+    </div>
+  </div>
+
+  <h2>What I do</h2>
+  <ul>
+    <li>Real-time charting: history (HPI), review of systems (ROS), exam, assessment, and plan</li>
+    <li>Medication name, dose, and history checks, with discrepancies flagged to the clinician</li>
+    <li>Refills, prior authorizations, referrals, lab and imaging follow-up</li>
+    <li>Scribe training, custom EHR templates/macros, and chart quality review</li>
+  </ul>
+  <p class="mute">Systems: athenaOne, Epic, Allscripts, talkEHR</p>
+
+  <h2>Explore</h2>
+  <p>Review my <a href="#experience">clinical experience</a>, inspect <a href="#samples">fictional sample chart notes</a> written to demonstrate documentation style, or check my <a href="#education">education and core competencies</a>.</p>
+</main>
+
+<footer>
+  <span>Muhammad Hamood Ur Rehman Khan, Pharm.D</span>
+  <span><a href="mailto:raja.hamood007@gmail.com">raja.hamood007@gmail.com</a></span>
+</footer>
+</section>
+<section class="page" id="p-experience">
+<main>
+  <h1>Clinical Experience</h1>
+  <p class="role">Remote medical scribing, chart quality assurance, and virtual healthcare administration across U.S. outpatient specialties.</p>
+
+  <div class="card">
+    <h3>Team Lead Medical Scribe — U and B Solutions</h3>
+    <p class="mute">February 2026 to present | athenaOne</p>
+    <ul>
+      <li>Document 20–24+ patient encounters per shift in real time, capturing HPI, ROS, physical exams, assessments, and treatment plans.</li>
+      <li>Train and onboard new remote medical scribes on clinical workflows, EHR templates, and documentation macros, conducting quality assurance reviews to ensure charting accuracy and HIPAA compliance.</li>
+      <li>Support accurate ICD-10 diagnosis and CPT procedural coding to ensure billing readiness and regulatory compliance.</li>
+      <li>Audit patient charts for completeness while managing diagnostic lab reports, imaging results, and specialist referrals.</li>
+    </ul>
+  </div>
+
+  <div class="card">
+    <h3>Virtual Medical Assistant / Medical Scribe — CareSync Health</h3>
+    <p class="mute">July 2024 to March 2025, July to November 2025</p>
+    <ul>
+      <li>Documented patient encounters accurately in real time during live consultations, adhering strictly to medical and compliance standards.</li>
+      <li>Monitored and processed prescription refills regularly to ensure timely medication access for patients.</li>
+      <li>Handled medication prior authorizations by coordinating directly with insurance providers to secure timely approvals.</li>
+      <li>Managed patient referrals and facilitated medical supply orders through designated vendors.</li>
+      <li>Prepared and submitted clinical paperwork, including FMLA, Disability Placard, and POLST forms.</li>
+      <li>Addressed patient inquiries via email and phone and provided backup appointment scheduling support.</li>
+    </ul>
+  </div>
+
+  <div class="card">
+    <h3>Virtual Medical Assistant &amp; Medical Scribe — Prime Health Services</h3>
+    <p class="mute">October 2023 to June 2024</p>
+    <ul>
+      <li>Supported Nurse Practitioners (NPs) and Medical Doctors (MDs) across multiple specialties—initially collaborating with providers in Internal Medicine before earning a promotion to the Psychiatry Department.</li>
+      <li>Processed medication refills while verifying patient compliance, including reviewing Urine Drug Screens (UDS) prior to controlled-substance refill approvals.</li>
+      <li>Coordinated and transmitted diagnostic lab tests and imaging orders per provider directives.</li>
+      <li>Managed specialist referrals to external healthcare facilities and communicated directly with pharmacies to resolve prescription issues.</li>
+      <li>Responded to patient emails and inquiries, ensuring timely provider follow-ups.</li>
+    </ul>
+  </div>
+</main>
+
+<footer>
+  <span>Muhammad Hamood Ur Rehman Khan, Pharm.D</span>
+  <span><a href="#contact">Get in touch</a></span>
+</footer>
+</section>
+<section class="page" id="p-samples">
+<main>
+  <h1>Sample Chart Notes</h1>
+  <p><mark>Fictional patients and visits, written only to show documentation style. Not from any real record.</mark></p>
+
+  <h2>1. Internal Medicine — Chronic Care Follow-up</h2>
+  <article class="note">
+    <div><b>Visit</b><span>Follow-up for hypertension and type 2 diabetes</span></div>
+    <div><b>HPI</b><span>54-year-old male presents for follow-up. He has been taking lisinopril 10 mg daily for management of hypertension and metformin 1000 mg twice daily for management of diabetes, without missed doses. He has been monitoring his blood pressure at home, with readings averaging 145–150/90–95. He denies chest pain, dyspnea, headache, vision changes or hypoglycemia symptoms.</span></div>
+    <div><b>ROS</b><span>Negative for chest pain, shortness of breath, dizziness and edema.</span></div>
+    <div><b>Exam</b><span>BP 148/92, HR 78. No distress. Regular heart rhythm, no murmur. Lungs clear. No leg edema.</span></div>
+    <div><b>Results</b><span>HbA1c 7.4%. Creatinine and potassium within normal limits.</span></div>
+    <div><b>Assessment and plan</b><ol>
+      <li>Hypertension (I10) with type 2 diabetes, above goal. Provider increased lisinopril to 20 mg daily. Repeat BMP in 1–2 weeks. Continue home BP log.</li>
+      <li>Type 2 diabetes (E11.9), slightly above goal. Continue metformin. Reinforced diet and activity. Repeat HbA1c in 3 months.</li>
+    </ol></div>
+    <p>Follow up in 4 weeks or sooner for new symptoms.</p>
+  </article>
+
+  <h2>2. Psychiatry — Medication Management Follow-up</h2>
+  <article class="note">
+    <div><b>Visit</b><span>Follow-up for Generalized Anxiety Disorder (GAD)</span></div>
+    <div><b>HPI</b><span>32-year-old female presents for routine medication management. She has been taking sertraline 50 mg daily for 6 weeks with good adherence and reports mild improvement in daily worry and sleep onset. Denies panic attacks, adverse GI effects, agitation, or suicidal/homicidal ideation.</span></div>
+    <div><b>MSE</b><span>Alert, oriented x4. Neat grooming. Good eye contact. Speech normal rate and volume. Mood "a little less stressed"; affect congruent and euthymic. Thought process linear. Insight and judgment good.</span></div>
+    <div><b>Screening</b><span>GAD-7 score: 9 (down from 14 at baseline). PHQ-9 score: 4.</span></div>
+    <div><b>Assessment and plan</b><ol>
+      <li>Generalized anxiety disorder (F41.1), improving on current regimen. Provider increased sertraline to 75 mg daily for optimal symptom control. Reviewed potential transient side effects and warning signs.</li>
+      <li>Continue weekly cognitive behavioral therapy (CBT). Safety plan reviewed; crisis resources provided.</li>
+    </ol></div>
+    <p>Follow up in 4 weeks to reassess tolerability and GAD-7 score.</p>
+  </article>
+</main>
+
+<footer>
+  <span>Muhammad Hamood Ur Rehman Khan, Pharm.D</span>
+  <span>All samples are strictly fictional</span>
+</footer>
+</section>
+<section class="page" id="p-education">
+<main>
+  <h1>Education &amp; Skills</h1>
+
+  <h2>Education</h2>
+  <div class="card">
+    <h3>M.Phil. Pharmacy Practice</h3>
+    <p class="mute">Riphah International University | In progress</p>
+    <p>Postgraduate focus on clinical pharmacy practice, medication safety, and quantitative research methodology.</p>
+  </div>
+  <div class="card">
+    <h3>Doctor of Pharmacy (Pharm.D)</h3>
+    <p class="mute">Hajvery University | 2025</p>
+    <p>Registered Pharmacist. Final-year research involved statistical modeling and evaluation of topical formulations using SPSS.</p>
+  </div>
+
+  <h2>EHR / EMR Platforms</h2>
+  <ul class="pill-list">
+    <li>athenaOne</li>
+    <li>Epic Systems</li>
+    <li>Allscripts</li>
+    <li>talkEHR</li>
+  </ul>
+
+  <h2>Clinical &amp; Administrative Competencies</h2>
+  <ul>
+    <li>Real-time medical scribing (HPI, ROS, Physical Exam, Assessment &amp; Plan, MSE)</li>
+    <li>ICD-10 diagnosis coding and CPT procedural coding support</li>
+    <li>Medication reconciliation, refill verification, and Urine Drug Screen (UDS) review</li>
+    <li>Prior authorizations, specialist referrals, FMLA, Disability Placard, and POLST forms</li>
+    <li>HIPAA compliance, data privacy, and chart quality assurance auditing</li>
+    <li>Remote scribe onboarding, training, and custom macro/template creation</li>
+  </ul>
+
+  <h2>Research &amp; Tools</h2>
+  <ul class="pill-list">
+    <li>SPSS Biostatistics</li>
+    <li>EndNote</li>
+    <li>Google Sheets Automation</li>
+    <li>Medical Terminology</li>
+    <li>High-Speed Typing</li>
+  </ul>
+</main>
+
+<footer>
+  <span>Muhammad Hamood Ur Rehman Khan, Pharm.D</span>
+  <span><a href="#experience">View Experience</a></span>
+</footer>
+</section>
+<section class="page" id="p-contact">
+<main>
+  <h1>Contact</h1>
+  <p class="role">Available for remote medical scribing, virtual clinical documentation, and scribe team leadership across U.S. time zones.</p>
+
+  <div class="card">
+    <h3>Direct Email</h3>
+    <p><a href="mailto:raja.hamood007@gmail.com">raja.hamood007@gmail.com</a></p>
+    <p class="mute">Typically responds within 24 hours.</p>
+  </div>
+
+  <h2>Availability &amp; Setup</h2>
+  <ul>
+    <li><strong>Time zones:</strong> Full overlap with U.S. clinical shifts (EST, CST, MST, PST).</li>
+    <li><strong>Compliance:</strong> Trained in HIPAA privacy standards and secure remote EHR workflows.</li>
+    <li><strong>Workstation:</strong> Dedicated Windows laptop, high-speed internet, and backup power for uninterrupted live consultations.</li>
+  </ul>
+
+  <p>
+    <a href="mailto:raja.hamood007@gmail.com?subject=Remote%20Medical%20Scribe%20Inquiry" class="btn">Send an Email</a>
+  </p>
+</main>
+
+<footer>
+  <span>Muhammad Hamood Ur Rehman Khan, Pharm.D</span>
+  <span>Remote Clinical Documentation</span>
+</footer>
+</section>
+<script>
+document.documentElement.classList.add('js');
+function show(){var id=location.hash.slice(1);if(!document.getElementById('p-'+id))id='home';
+document.querySelectorAll('.page').forEach(function(p){p.classList.toggle('show',p.id==='p-'+id)});
+document.querySelectorAll('.nav-links a').forEach(function(a){a.classList.toggle('active',a.getAttribute('href')==='#'+id)});
+scrollTo(0,0)}
+addEventListener('hashchange',show);show();
+</script>
+</body>
+</html>
